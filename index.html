@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jack Lafiandra — Backend Engineer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <span class="nav-logo">jlafiandra</span>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <p class="hero-greeting animate-fade-up" style="--delay: 0.1s">Hey, I'm</p>
+      <h1 class="hero-name animate-fade-up" style="--delay: 0.25s">Jack Lafiandra</h1>
+      <p class="hero-tagline animate-fade-up" style="--delay: 0.4s">
+        Backend engineer who loves building things that scale.
+        <br />Currently making blockchain feel like the internet at
+        <span class="accent">Polymer Labs</span>.
+      </p>
+      <div class="hero-cta animate-fade-up" style="--delay: 0.55s">
+        <a href="#contact" class="btn-primary">Get in touch</a>
+        <a href="#experience" class="btn-secondary">See my work</a>
+      </div>
+    </div>
+    <div class="hero-bg-orb orb-1"></div>
+    <div class="hero-bg-orb orb-2"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">About me</h2>
+      <div class="about-grid">
+        <div class="about-text animate-on-scroll">
+          <p>
+            I'm a backend engineer based in <strong>New York, NY</strong> with a Master's from Georgia Tech
+            and a few years of experience building distributed systems at scale — from Amazon Ads
+            processing 100M+ rows per job to owning a customer-facing API at a Series A crypto startup.
+          </p>
+          <p>
+            I'm drawn to hard infrastructure problems: consistency guarantees, latency at scale,
+            and systems that just don't go down. I also love AI tooling — I built an agentic Slack bot
+            powered by Claude that became my team's go-to incident response tool.
+          </p>
+          <p>
+            When I'm not deep in a Go service or PostgreSQL schema, I'm probably thinking about
+            the next thing to build.
+          </p>
+        </div>
+        <div class="about-stats animate-on-scroll">
+          <div class="stat-card">
+            <span class="stat-number">$1.1B+</span>
+            <span class="stat-label">transaction value processed</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">99.975%</span>
+            <span class="stat-label">API uptime maintained</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">50+</span>
+            <span class="stat-label">blockchain integrations</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number">&lt;200ms</span>
+            <span class="stat-label">p95 API latency</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section section-alt" id="experience">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Where I've worked</h2>
+      <div class="timeline">
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Senior Backend Engineer</h3>
+                <p class="timeline-company">Polymer Labs</p>
+              </div>
+              <span class="timeline-date">Nov 2023 – Present</span>
+            </div>
+            <p class="timeline-stack">Go · TypeScript · PostgreSQL · Riverqueue · GCP</p>
+            <ul class="timeline-bullets">
+              <li>Joined as an early engineer at a Series A startup building cross-chain interoperability infrastructure — helped take the product from zero to revenue with 50+ blockchain integrations and $1.1B in total transaction value.</li>
+              <li>Own the customer-facing API as tech lead: API design, database health, and keeping the lights on at 99.975%+ uptime and sub-200ms p95 latency.</li>
+              <li>Co-architected a backend system using transactional enqueuing to guarantee strong consistency while letting users generate proofs and execute transactions across multiple chains.</li>
+              <li>Built an agentic Slack bot on Claude API that became the team's go-to incident tool — it autonomously investigates alerts, runs remediation workflows (Kubernetes, RPC endpoints, internal APIs), and even drafts customer ticket replies.</li>
+              <li>Currently designing a payment hub so users can buy API credits without ever touching a crypto wallet, gas fee, or transaction settlement.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Backend Software Engineer</h3>
+                <p class="timeline-company">Amazon</p>
+              </div>
+              <span class="timeline-date">Aug 2022 – Nov 2023</span>
+            </div>
+            <p class="timeline-stack">Scala · Java · Apache Spark · AWS EMR</p>
+            <ul class="timeline-bullets">
+              <li>Worked on the Amazon Ads team building distributed systems for high-volume ad sourcing — we're talking 100M+ rows processed per job.</li>
+              <li>Partnered with data scientists to take ad sourcing and keyword recommendation models from PySpark notebooks to production EMR jobs, cutting overnight runtime from 7 hours to 5.</li>
+              <li>Owned the keyword recommendation API service and pushed success rate from 90% to 99.75% through A/B testing and digging into CTR and revenue metrics.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="timeline-item animate-on-scroll">
+          <div class="timeline-marker"></div>
+          <div class="timeline-content">
+            <div class="timeline-header">
+              <div>
+                <h3 class="timeline-role">Full Stack Software Engineer</h3>
+                <p class="timeline-company">Capital One</p>
+              </div>
+              <span class="timeline-date">Aug 2021 – Aug 2022</span>
+            </div>
+            <p class="timeline-stack">AWS · Python · Objective-C · Jenkins · CloudFormation</p>
+            <ul class="timeline-bullets">
+              <li>Maintained an internal security tool handling privilege escalation and hardware access controls across the enterprise — the kind of thing that can't break.</li>
+              <li>Led a project to spin up on-demand testing infrastructure with CloudFormation and Lambda for automated validation.</li>
+              <li>Also interned here in summers 2019 &amp; 2020, building onboarding tools for Capital One's data-streaming service — Scala backend API and a full-stack internal web app.</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section class="section" id="education">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">Education &amp; Research</h2>
+      <div class="edu-grid">
+
+        <div class="edu-card animate-on-scroll">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <h3>M.S. Computer Science</h3>
+            <p class="edu-school">Georgia Institute of Technology</p>
+            <p class="edu-date">Graduated Summer 2021</p>
+            <p class="edu-detail">Concentration: Computing Systems</p>
+          </div>
+        </div>
+
+        <div class="edu-card animate-on-scroll">
+          <div class="edu-icon">🎓</div>
+          <div class="edu-body">
+            <h3>B.S. Computer Science</h3>
+            <p class="edu-school">Georgia Institute of Technology</p>
+            <p class="edu-date">Graduated Fall 2019</p>
+            <p class="edu-detail">Concentration: Intelligence &amp; Computer Systems/Architecture</p>
+          </div>
+        </div>
+
+        <div class="edu-card research-card animate-on-scroll">
+          <div class="edu-icon">🔬</div>
+          <div class="edu-body">
+            <h3>Master's Thesis</h3>
+            <p class="edu-school">Georgia Tech · Spring 2020 – Summer 2021</p>
+            <p class="edu-detail">
+              Researched EDGE architecture as a low-energy alternative to CMOS. Wrote a backend
+              compiler for the EDGE assembly language in C++/LLVM and authored
+              <em>"BRAT: Branch Prediction via Adaptive Training."</em>
+            </p>
+          </div>
+        </div>
+
+        <div class="edu-card research-card animate-on-scroll">
+          <div class="edu-icon">🔌</div>
+          <div class="edu-body">
+            <h3>Undergraduate Research</h3>
+            <p class="edu-school">Georgia Tech · Fall 2018 – Fall 2019</p>
+            <p class="edu-detail">
+              Explored FPGA acceleration for kernel functions, specifically targeting anomaly
+              detection improvements in modern network intrusion detection systems (NIDS).
+            </p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section section-alt" id="skills">
+    <div class="container">
+      <h2 class="section-title animate-on-scroll">What I work with</h2>
+      <div class="skills-grid">
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">Primary Languages</h4>
+          <div class="skill-tags">
+            <span class="tag tag-primary">Go</span>
+            <span class="tag tag-primary">Python</span>
+            <span class="tag tag-primary">TypeScript</span>
+          </div>
+        </div>
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">Also Comfortable With</h4>
+          <div class="skill-tags">
+            <span class="tag">Scala</span>
+            <span class="tag">Java</span>
+            <span class="tag">C/C++</span>
+            <span class="tag">Rust</span>
+          </div>
+        </div>
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">Backend &amp; Infrastructure</h4>
+          <div class="skill-tags">
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">MongoDB</span>
+            <span class="tag">GCP</span>
+            <span class="tag">AWS</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Riverqueue</span>
+            <span class="tag">Apache Spark</span>
+            <span class="tag">Kubernetes</span>
+          </div>
+        </div>
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">Frontend</h4>
+          <div class="skill-tags">
+            <span class="tag">React</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </div>
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">Tools &amp; Practices</h4>
+          <div class="skill-tags">
+            <span class="tag">API Design</span>
+            <span class="tag">A/B Testing</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">SQL</span>
+            <span class="tag">Git</span>
+            <span class="tag">Linux</span>
+            <span class="tag">CloudFormation</span>
+          </div>
+        </div>
+
+        <div class="skill-group animate-on-scroll">
+          <h4 class="skill-group-title">AI &amp; Automation</h4>
+          <div class="skill-tags">
+            <span class="tag tag-accent">Claude API</span>
+            <span class="tag tag-accent">Claude Code</span>
+            <span class="tag tag-accent">Prompt Engineering</span>
+            <span class="tag tag-accent">Agentic Tooling</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section" id="contact">
+    <div class="container contact-container">
+      <h2 class="section-title animate-on-scroll">Let's talk</h2>
+      <p class="contact-sub animate-on-scroll">
+        Open to interesting opportunities, collaborations, or just a good conversation
+        about distributed systems or AI tooling.
+      </p>
+      <div class="contact-links animate-on-scroll">
+        <a href="mailto:jllafiandra96@gmail.com" class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="4" width="20" height="16" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+          <span>jllafiandra96@gmail.com</span>
+        </a>
+        <a href="https://linkedin.com/in/jonathanlafiandra" target="_blank" rel="noopener" class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+            <rect x="2" y="9" width="4" height="12"/>
+            <circle cx="4" cy="4" r="2"/>
+          </svg>
+          <span>linkedin.com/in/jonathanlafiandra</span>
+        </a>
+        <a href="https://github.com/jlafiandra6" target="_blank" rel="noopener" class="contact-card">
+          <svg class="contact-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+          <span>github.com/jlafiandra6</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>Built by Jack · New York, NY · 2025</p>
+  </footer>
+
+  <!-- Scroll animation trigger -->
+  <script>
+    // Minimal vanilla JS only for IntersectionObserver scroll animations
+    const observer = new IntersectionObserver(
+      (entries) => entries.forEach(e => e.isIntersecting && e.target.classList.add('visible')),
+      { threshold: 0.12 }
+    );
+    document.querySelectorAll('.animate-on-scroll').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
